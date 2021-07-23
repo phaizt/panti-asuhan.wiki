@@ -1,1 +1,1 @@
-Welcome to the panti-asuhan wiki!
+lorem ipsum dolor sit amet
